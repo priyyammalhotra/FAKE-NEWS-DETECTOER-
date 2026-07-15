@@ -1,10 +1,10 @@
-# TruthLens AI — Fake News Detection with Linguistic Analysis
+# Fake News Detection 
 
 A fake news classifier that combines NLP-based linguistic features with classical ML models, and a Watson Assistant layer that explains why a headline was flagged.
 
 ## Problem
 
-Fake news detection is not a simple keyword-matching task. Many models overfit to dataset-specific artifacts (e.g., publication source, capitalization) instead of real linguistic signals. This project focuses on genuine textual cues — sentiment extremity, entity consistency, sensational language patterns — rather than shortcuts.
+Fake news detection is not a simple keyword-matching task. Many models overfit to dataset specific artifacts (e.g., publication source, capitalization) instead of real linguistic signals. This project focuses on genuine textual cues — sentiment extremity, entity consistency, sensational language patterns rather than shortcuts.
 
 ## Dataset
 
@@ -49,10 +49,7 @@ raw text → preprocessing (NLTK) → feature extraction (NER, sentiment, POS)
 **Best model:** **Random Forest** 
 It achieves the highest overall performance across all key metrics (F1-Score: 0.9325, ROC-AUC: 0.9674). Random Forest also handles the combination of dense numeric vectors (our linguistic features) and highly sparse TF-IDF text features effectively, resisting overfitting and managing non-linear feature relationships better than Logistic Regression or KNN. 
 
-## Key Decisions
 
-- **Why Random Forest was selected:** Besides outperforming other models, ensemble methods like Random Forest are robust against the noise often present in textual data and reduce variance, which helps limit false positives (flagging real news as fake), a critical cost in content moderation.
-- **Known limitation:** Dataset source bias (e.g., specific political topics may dominate the ISOT dataset, leading to topic-overfitting). While we scrubbed explicit publisher leakages (like `(Reuters)`), some nuanced stylistic elements might remain. Furthermore, calculating NLTK NER features at runtime is slightly computationally heavy.
 
 ## Setup
 
@@ -71,5 +68,5 @@ It achieves the highest overall performance across all key metrics (F1-Score: 0.
    ```
 
 ## Screenshots
-
-*(Insert your training run output, confusion matrix, and Watson explanation demo here!)*
+## [PROOF OF REAL NEWS DETECTION](<Screenshot 2026-07-15 235847.png>)
+## [PROOF OF FAKE NEWS DETECTION](<Screenshot 2026-07-16 000010.png>)
