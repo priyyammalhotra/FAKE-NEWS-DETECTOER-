@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Machine Learning Models & Large Datasets
+# Ignore serialized model files to save space on GitHub
+*.pkl
+best_truthlens_model.pkl
+tfidf_vectorizer.pkl
+
+# Ignore generated datasets
+truthlens_features.csv
+*.csv
+
+# Logs and databases
+*.log
+*.sqlite3

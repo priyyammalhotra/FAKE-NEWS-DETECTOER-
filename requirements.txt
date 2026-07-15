@@ -1,0 +1,11 @@
+# TruthLens AI - Dependencies
+# All from the scikit-learn / data science ecosystem covered in Module 2
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+joblib>=1.3.0                # For model serialization (ships with sklearn)
+nltk>=3.8.0                  # NLP Layer: preprocessing, POS, NER, sentiment
+datasets>=5.0.0              # For downloading the ISOT dataset from HuggingFace
+scipy>=1.10.0                # For sparse matrix operations (hstack)
